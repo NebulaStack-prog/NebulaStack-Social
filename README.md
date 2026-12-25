@@ -17,6 +17,7 @@ Make programming and everyday computer tasks more accessible by giving people a 
 | ID     | Project        |Links  | Status |
 | ------ | -------------- |-------| :----: |
 | **NS-027** | **Nesty – Voice Assistant 2** | [More...](https://github.com/NebulaStack-prog/Voice-Assistant-2) | 🚧 Testing |
+| **NS-028** | **Class Mind** | [More...](https://github.com/NebulaStack-prog/Class-Mind) | 🚧 Testing |
 
 ## 🛠 Technology Stack
 
