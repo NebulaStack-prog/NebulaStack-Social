@@ -17,8 +17,8 @@ Make programming and everyday computer tasks more accessible by giving people a 
 | ID     | Project        |Links  | Status |
 | ------ | -------------- |-------| :----: |
 | **NS-027** | **Nesty – Voice Assistant 2** | [More...](https://github.com/NebulaStack-prog/Voice-Assistant-2) | 🚧 Testing |
-| **NS-028** | **ClassMind 2.0** | [More...](https://github.com/NebulaStack-prog/Class-Mind) | Research preview |
-| **R1** | **Arena** | [More...](https://github.com/NebulaStack-prog/Arena) | 🚧 Testing |
+| **NS-028** | **ClassMind** | [More...](https://github.com/NebulaStack-prog/Class-Mind) | Research preview |
+| **NS-029** | **Arena** | [More...](https://github.com/NebulaStack-prog/Arena) | 🚧 Testing |
 
 **ClassMind** models a classroom with 18 students. **Arena** simplifies the same question to a game between one student and one teacher. Both use simulated data.
 
