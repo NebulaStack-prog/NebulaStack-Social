@@ -1,10 +1,10 @@
 # 💙 NebulaStack – Social
 
-> **Digital Accessibility • Assistive Technology • Inclusive Education**
+> **Digital Accessibility • Inclusive Education • Social Simulation**
 
 ## 📖 About
 
-**NebulaStack – Social** is the branch of the NESTIMS ecosystem dedicated to digital accessibility and assistive technology for people with disabilities.
+**NebulaStack – Social** is the branch of the NESTIMS ecosystem dedicated to accessible learning and computational models of social interaction.
 
 Its first project, **Nesty**, helps blind and low-vision learners write, run and debug code using voice commands, keyboard shortcuts and spoken feedback.
 
@@ -17,7 +17,10 @@ Make programming and everyday computer tasks more accessible by giving people a 
 | ID     | Project        |Links  | Status |
 | ------ | -------------- |-------| :----: |
 | **NS-027** | **Nesty – Voice Assistant 2** | [More...](https://github.com/NebulaStack-prog/Voice-Assistant-2) | 🚧 Testing |
-| **NS-028** | **Class Mind** | [More...](https://github.com/NebulaStack-prog/Class-Mind) | 🚧 Testing |
+| **NS-028** | **ClassMind 2.0** | [More...](https://github.com/NebulaStack-prog/Class-Mind) | Research preview |
+| **R1** | **Arena** | [More...](https://github.com/NebulaStack-prog/Arena) | 🚧 Testing |
+
+**ClassMind** models a classroom with 18 students. **Arena** simplifies the same question to a game between one student and one teacher. Both use simulated data.
 
 ## 🛠 Technology Stack
 
